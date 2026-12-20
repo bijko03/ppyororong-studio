@@ -42,7 +42,7 @@
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Any (웹 브라우저)",
       "inLanguage": "ko-KR",
-      "description": "연봉과 비과세 월액, 부양가족 수를 넣으면 2026년 4대보험 요율과 근로소득세를 반영한 월 실수령액을 계산합니다.",
+      "description": "연봉과 비과세 월액, 부양가족 수를 넣으면 2027년 4대보험 요율과 근로소득세를 반영한 월 실수령액을 계산합니다.",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
       "publisher": { "@id": "https://bijko03.github.io/ppyororong-studio/#organization" }
@@ -87,10 +87,10 @@
         },
         {
           "@type": "Question",
-          "name": "2026년 4대보험 근로자 부담 요율은 얼마인가요?",
+          "name": "2027년 4대보험 근로자 부담 요율은 얼마인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "국민연금 4.5%, 건강보험 3.545%, 장기요양보험은 건강보험료의 12.95%, 고용보험 0.9%입니다. 연봉 4,200만 원(월 350만 원), 비과세 월액 20만 원, 부양가족 1명 기준이면 월 공제 472,511원, 월 실수령 3,027,489원이 계산됩니다."
+            "text": "국민연금 5.0%, 건강보험 3.595%, 장기요양보험은 건강보험료의 13.90%, 고용보험 0.9%입니다. 연봉 4,200만 원(월 350만 원), 비과세 월액 20만 원, 부양가족 1명 기준이면 월 공제 489,279원, 월 실수령 3,010,721원이 계산됩니다."
           }
         },
         {
@@ -126,7 +126,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="tools.css?v=20261215b">
+<link rel="stylesheet" href="tools.css?v=20261220">
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-2004702778711697">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2004702778711697" crossorigin="anonymous"></script>
@@ -165,7 +165,7 @@
       <span class="tools-badge">회원가입 없음</span>
       <span class="tools-badge">입력값은 브라우저 밖으로 안 나감</span>
       <span class="tools-badge">휴대폰에서도 그대로</span>
-      <span class="tools-badge">2026년 기준 요율로 직접 수정 가능</span>
+      <span class="tools-badge">2027년 기준 요율로 직접 수정 가능</span>
     </div>
   </section>
 
@@ -253,15 +253,15 @@
             <span class="v" id="s-gross">—</span>
           </div>
           <div class="row">
-            <span class="k">국민연금<b id="s-pen-label">과세급여의 4.5%</b></span>
+            <span class="k">국민연금<b id="s-pen-label">과세급여의 5.0%</b></span>
             <span class="v minus" id="s-pen">—</span>
           </div>
           <div class="row">
-            <span class="k">건강보험<b id="s-hi-label">과세급여의 3.545%</b></span>
+            <span class="k">건강보험<b id="s-hi-label">과세급여의 3.595%</b></span>
             <span class="v minus" id="s-hi">—</span>
           </div>
           <div class="row">
-            <span class="k">장기요양보험<b>건강보험료의 12.95%</b></span>
+            <span class="k">장기요양보험<b>건강보험료의 13.90%</b></span>
             <span class="v minus" id="s-lt">—</span>
           </div>
           <div class="row">
@@ -341,13 +341,13 @@
       <h3>계산식 (그대로 검산해 보세요)</h3>
       <ul>
         <li>과세급여(연) = <code>연봉 − 비과세 월액 × 12</code></li>
-        <li>4대보험(월) = <code>과세급여 ÷ 12 × (4.5% + 3.545% + 0.9%)</code> + <code>건강보험료 × 12.95%</code></li>
+        <li>4대보험(월) = <code>과세급여 ÷ 12 × (5.0% + 3.595% + 0.9%)</code> + <code>건강보험료 × 13.90%</code></li>
         <li>소득세 = <code>(과세표준 × 세율 − 누진공제) − 근로소득세액공제</code>, 지방소득세 = <code>소득세 × 10%</code></li>
         <li>월 실수령액 = <code>월 총급여 − 4대보험 − (소득세 + 지방소득세) ÷ 12</code></li>
       </ul>
     </div>
     <p class="disclaimer">
-      ※ 요율은 2026년 기준 근로자 부담분(국민연금 4.5% · 건강보험 3.545% · 장기요양 건강보험료의 12.95% · 고용보험 0.9%)입니다.
+      ※ 요율은 2027년 기준 근로자 부담분(국민연금 5.0% · 건강보험 3.595% · 장기요양 건강보험료의 13.90% · 고용보험 0.9%)입니다. 고용보험 1% 인상안은 입법예고 단계라 0.9%로 계산했습니다.
       실제 부과는 보수월액 상·하한, 회사별 정산, 연말정산에 따라 달라지며 이 계산기는 참고용입니다. 세무 판단은 세무사에게 확인하세요.
     </p>
   </section>
@@ -735,9 +735,9 @@
         연말정산 결과, 회사 규정, 부양가족 변동, 카드·의료비 공제에 따라 실제 명세서와 차이가 납니다. 참고용으로 쓰시고 세무 판단은 세무사에게 확인하세요.</p>
     </details>
     <details>
-      <summary>2026년 4대보험 근로자 부담 요율은?</summary>
-      <p>국민연금 <b>4.5%</b>, 건강보험 <b>3.545%</b>, 장기요양보험은 <b>건강보험료의 12.95%</b>, 고용보험 <b>0.9%</b>입니다.
-        연봉 4,200만 원(월 350만 원)·비과세 20만 원·부양가족 1명 기준이면 월 공제 472,511원, 월 실수령 3,027,489원이 나옵니다.</p>
+      <summary>2027년 4대보험 근로자 부담 요율은?</summary>
+      <p>국민연금 <b>5.0%</b>, 건강보험 <b>3.595%</b>, 장기요양보험은 <b>건강보험료의 13.90%</b>, 고용보험 <b>0.9%</b>입니다.
+        연봉 4,200만 원(월 350만 원)·비과세 20만 원·부양가족 1명 기준이면 월 공제 489,279원, 월 실수령 3,010,721원이 나옵니다.</p>
     </details>
     <details>
       <summary>역마진은 언제 생기고, 권장 판매가는 어떻게 계산하나요?</summary>
@@ -808,6 +808,6 @@
   </div>
 </footer>
 
-<script src="tools.js?v=20261215" defer></script>
+<script src="tools.js?v=20261220" defer></script>
 </body>
 </html>
