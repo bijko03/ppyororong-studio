@@ -8,18 +8,18 @@
   var sortEl = document.getElementById("h-sort");
   var resetEl = document.getElementById("h-reset");
 
-  function todayKst() {
-    var now = new Date();
-    var kst = new Date(now.getTime() + (9 * 60 - (-now.getTimezoneOffset())) * 60000);
-    return kst;
+  function todayKstDate() {
+    var k = new Date(Date.now() + 9 * 3600000);
+    return Date.UTC(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate());
   }
-  function parseDate(s) { return new Date(s + "T23:59:59+09:00"); }
+  function ddayDiff(s) {
+    var p = s.split("-");
+    return Math.round((Date.UTC(+p[0], +p[1] - 1, +p[2]) - todayKstDate()) / 86400000);
+  }
 
   function updateDday() {
-    var now = new Date();
     document.querySelectorAll("[data-dday]").forEach(function (el) {
-      var d = parseDate(el.getAttribute("data-dday"));
-      var diff = Math.ceil((d - now) / 86400000);
+      var diff = ddayDiff(el.getAttribute("data-dday"));
       el.classList.remove("is-open", "is-soon", "is-closed");
       if (diff < 0) { el.textContent = "접수 마감"; el.classList.add("is-closed"); }
       else if (diff === 0) { el.textContent = "오늘 마감"; el.classList.add("is-soon"); }
