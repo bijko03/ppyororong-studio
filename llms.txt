@@ -15,7 +15,9 @@
 
 ## 페이지
 - [홈](https://bijko03.github.io/ppyororong-studio/): 스튜디오 소개, 무료 자료, 디지털 상품 14종, 맞춤 제작 안내, FAQ
-- [무료 계산기 3종](https://bijko03.github.io/ppyororong-studio/tools/): 위 계산기 3종의 사용법·계산식·자주 묻는 질문
+- [무료 계산기 3종](https://bijko03.github.io/ppyororong-studio/tools/): 위 계산기 3종의 사용법·계산식·자주 묻는 질문·자료 출처
+- [주거·청약 공고 찾기](https://bijko03.github.io/ppyororong-studio/housing/): 장기전세·공공분양·민영 무순위·공공지원 민간임대 공고를 지역·유형·예산·신혼부부·생애최초 조건으로 필터링. 공고별 보증금·분양가·일정·거주 요건·원문 링크 (자료 확인일 2026-12-20)
+- [알뜰픽 · 알뜰폰 요금 비교](https://bijko03.github.io/ppyororong-studio/mvno-zero/): 0원·10원·평생할인 요금제를 12·24개월 총액으로 비교, 가이드·계산 기준·출처
 
 ## 판매·문의 채널
 - [리틀리 링크 허브](https://litt.ly/ppyororong): 상품·채널 전체 목록

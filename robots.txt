@@ -33,3 +33,4 @@ User-agent: Applebot
 Allow: /
 
 Sitemap: https://bijko03.github.io/ppyororong-studio/sitemap.xml
+Sitemap: https://bijko03.github.io/sitemap.xml

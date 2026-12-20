@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bijko03.github.io/mvno-zero/sitemap.xml
+Sitemap: https://bijko03.github.io/ppyororong-studio/mvno-zero/sitemap.xml
