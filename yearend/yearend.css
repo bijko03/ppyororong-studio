@@ -1,0 +1,93 @@
+/* 뾰로롱 스튜디오 · 연말정산 간이 계산기 (2026년 귀속) */
+.y-hero { padding: 48px 0 18px; }
+.y-kicker { font-size: 14px; font-weight: 800; color: var(--accent-d); letter-spacing: .02em; }
+.y-hero h1 { font-size: clamp(34px, 5vw, 54px); margin-top: 8px; }
+.y-sub { max-width: 780px; margin-top: 14px; color: var(--ink-2); font-size: 17px; }
+.y-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.y-pills li {
+  font-size: 13px; font-weight: 600; color: var(--ink-2);
+  background: var(--white); border: 1px solid var(--line); border-radius: 100px; padding: 6px 12px;
+}
+
+.y-section { padding: 32px 0; }
+.y-alt { background: var(--paper-2); }
+.y-section h2 { font-size: clamp(22px, 3vw, 30px); margin-bottom: 16px; }
+
+.y-grid {
+  display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(340px, .88fr);
+  gap: 24px; align-items: start;
+}
+.y-form { display: flex; flex-direction: column; gap: 14px; }
+.y-card {
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px 20px 20px; margin: 0; box-shadow: 0 1px 2px rgba(28,27,26,.03);
+}
+.y-card legend { font-weight: 800; font-size: 17px; padding: 0 8px; color: var(--ink); }
+.y-field { margin-top: 10px; }
+.y-field label { display: block; font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.y-field label span { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+.y-field input, .y-field select {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: 10px;
+  font: inherit; font-size: 15px; color: var(--ink); background: var(--white);
+}
+.y-field input[inputmode="numeric"] { font-variant-numeric: tabular-nums; letter-spacing: .01em; }
+.y-field input:focus, .y-field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.y-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.y-checks { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.y-check { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; color: var(--ink-2); cursor: pointer; }
+.y-check input { margin-top: 4px; accent-color: var(--accent); width: 16px; height: 16px; }
+.y-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.y-actions .btn { border: 0; font-family: inherit; cursor: pointer; }
+
+.y-result {
+  position: sticky; top: 86px;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 20px 22px 22px; box-shadow: var(--shadow);
+}
+.y-empty { color: var(--muted); font-size: 15px; }
+.y-res-head { font-size: 13px; font-weight: 800; color: var(--accent-d); letter-spacing: .02em; }
+.y-res-title { font-size: 22px; font-weight: 800; margin-top: 4px; }
+.y-res-sum { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.y-sum-box { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 14px; }
+.y-sum-box b { display: block; font-size: 12px; color: var(--muted); font-weight: 700; }
+.y-sum-box strong { display: block; font-size: 20px; letter-spacing: -.02em; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.y-sum-box span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.y-res-list { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+.y-res-list h3 { font-size: 14px; font-weight: 800; margin: 10px 0 4px; }
+.y-res-list dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; margin: 0; }
+.y-res-list dt { font-size: 13px; color: var(--ink-2); }
+.y-res-list dd { font-size: 13px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; margin: 0; }
+.y-res-list .is-zero dd, .y-res-list .is-zero dt { color: var(--muted); font-weight: 500; }
+.y-res-notes { margin-top: 14px; background: var(--paper); border-radius: var(--radius-sm); padding: 12px 14px; }
+.y-res-notes ul { display: flex; flex-direction: column; gap: 6px; }
+.y-res-notes li { font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+.y-res-notes li b { color: var(--ink); }
+.y-legal-small { font-size: 11.5px; color: var(--muted); margin-top: 12px; line-height: 1.55; }
+
+.y-tablewrap { overflow-x: auto; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.y-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+.y-table th, .y-table td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.y-table thead th { background: var(--paper-2); font-weight: 800; }
+.y-table tbody tr:last-child td { border-bottom: 0; }
+.y-table td b { font-weight: 800; }
+.y-note { font-size: 13px; color: var(--muted); margin-top: 12px; line-height: 1.65; }
+.y-note a { text-decoration: underline; text-underline-offset: 3px; }
+
+.y-faq {
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: 14px 18px; margin-bottom: 10px;
+}
+.y-faq summary { font-weight: 700; font-size: 16px; cursor: pointer; }
+.y-faq p { margin-top: 8px; color: var(--ink-2); font-size: 15px; }
+
+.y-list { display: flex; flex-direction: column; gap: 8px; max-width: 900px; }
+.y-list li { font-size: 14.5px; color: var(--ink-2); padding-left: 14px; position: relative; }
+.y-list li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+.y-list a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 920px) {
+  .y-grid { grid-template-columns: 1fr; }
+  .y-result { position: static; order: -1; }
+  .y-row { grid-template-columns: 1fr; }
+  .y-hero { padding-top: 34px; }
+}

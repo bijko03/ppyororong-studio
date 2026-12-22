@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연말정산 간이 계산기 (2026년 귀속) — 카드 소득공제·월세·청약·의료비·교육비 | 뾰로롱 스튜디오</title>
+<meta name="description" content="총급여와 신용카드·체크카드 사용액, 월세, 청약저축, 의료비, 교육비를 넣으면 2026년 귀속 연말정산 예상 소득공제·세액공제를 바로 계산해 보는 무료 간이 계산기. 설치·회원가입 없이 브라우저에서만 계산.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1c1b1a">
+<link rel="canonical" href="https://bijko03.github.io/ppyororong-studio/yearend/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="뾰로롱 스튜디오">
+<meta property="og:title" content="연말정산 간이 계산기 (2026년 귀속) — 카드·월세·청약·의료비·교육비">
+<meta property="og:description" content="2026년 귀속 기준 신용카드 등 소득공제와 월세·의료비·교육비·연금계좌 세액공제를 간이로 계산해 보는 무료 도구.">
+<meta property="og:url" content="https://bijko03.github.io/ppyororong-studio/yearend/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c1b1a'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23e2603a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="yearend.css?v=20261222">
+<meta name="google-adsense-account" content="ca-pub-2004702778711697">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2004702778711697" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bijko03.github.io/ppyororong-studio/yearend/#calculator",
+      "name": "연말정산 간이 계산기 (2026년 귀속)",
+      "url": "https://bijko03.github.io/ppyororong-studio/yearend/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "description": "총급여와 카드 사용액·월세·청약저축·의료비·교육비를 넣으면 2026년 귀속 신용카드 등 소득공제와 세액공제를 간이 추정하는 무료 계산기.",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "dateModified": "2026-12-22",
+      "publisher": { "@id": "https://bijko03.github.io/ppyororong-studio/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "뾰로롱 스튜디오", "item": "https://bijko03.github.io/ppyororong-studio/" },
+        { "@type": "ListItem", "position": 2, "name": "연말정산 간이 계산기", "item": "https://bijko03.github.io/ppyororong-studio/yearend/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026년 귀속 연말정산은 언제 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년에 받은 근로소득을 2027년 1~2월에 회사에서 정산합니다. 국세청은 연말정산 간소화 서비스를 2027년 1월 15일에 개통할 예정이며, 회사가 일괄제공을 신청했다면 근로자는 1월 19일까지 동의하면 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "신용카드와 체크카드 중 뭘 쓰는 게 유리한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "연간 사용액이 총급여의 25%를 넘는지가 먼저입니다. 25%까지는 어떤 수단으로 써도 공제 결과가 같고, 25%를 넘는 금액부터 신용카드 15%, 체크카드·현금영수증 30%, 전통시장·대중교통 40%가 적용됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "월세 세액공제는 얼마까지 받을 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 귀속은 연 월세액 1,000만원 한도로 총급여 8,000만원 이하 무주택 세대주(배우자)가 15%(총급여 5,500만원 이하 17%)를 세액공제 받습니다. 2027년 1월 1일 이후 지급분부터 한도가 1,400만원으로 늘어납니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "주택청약종합저축 소득공제는 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "총급여 7,000만원 이하 무주택 세대주 또는 배우자가 연 300만원까지 납입한 금액의 40%(최대 120만원)를 소득공제 받습니다. 가입 은행에 무주택확인서를 다음 해 2월 말까지 제출해야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 값이 서버로 전송되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 모든 계산은 브라우저 안에서만 이뤄지고 입력값은 어디에도 저장·전송되지 않습니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">계산기로 바로 가기</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="뾰로롱 스튜디오 홈">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">뾰로롱<span class="brand-sub">도구함</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="index.html" aria-current="page">연말정산 계산기</a>
+      <a href="../tools/">무료 계산기</a>
+      <a href="../housing/">주거 공고 찾기</a>
+      <a href="../mvno-zero/">알뜰폰 비교</a>
+    </nav>
+    <a class="btn btn-ink btn-sm header-cta" href="#calc">계산해 보기</a>
+  </div>
+</header>
+
+<main>
+  <section class="y-hero">
+    <div class="wrap">
+      <p class="y-kicker">2026년 귀속 · 2027년 1~2월 정산</p>
+      <h1>연말정산 간이 계산기</h1>
+      <p class="y-sub">총급여와 카드 사용액, 월세·청약저축·의료비·교육비를 넣으면 <b>2026년 귀속 기준</b>으로 신용카드 등 소득공제와 세액공제를 바로 가늠해 봅니다. 회원가입·설치 없이 브라우저에서만 계산합니다.</p>
+      <ul class="y-pills">
+        <li>신용카드 15% · 체크 30% · 전통시장·대중교통 40%</li>
+        <li>총급여 25% 문턱</li>
+        <li>월세 15~17% · 청약 40%</li>
+        <li>의료비·교육비 15%</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="y-section" id="calc">
+    <div class="wrap y-grid">
+      <form class="y-form" id="yearend-form" autocomplete="off" novalidate>
+        <fieldset class="y-card">
+          <legend>1. 기본 정보</legend>
+          <div class="y-field">
+            <label for="gross">총급여 (연, 원) <span>비과세를 뺀 급여 합계 · 급여명세서 연간 합계</span></label>
+            <input type="text" id="gross" inputmode="numeric" placeholder="예: 50,000,000" value="50,000,000">
+          </div>
+          <div class="y-row">
+            <div class="y-field">
+              <label for="kids">카드 한도 가산 자녀등 <span>20세 이하 기본공제 대상 자녀 등</span></label>
+              <select id="kids">
+                <option value="0">없음 (기본한도)</option>
+                <option value="1">1명 (+50만)</option>
+                <option value="2">2명 이상 (+100만)</option>
+              </select>
+            </div>
+            <div class="y-field">
+              <label for="taxkids">자녀세액공제 대상 <span>2026년 귀속 9세 이상 자녀 (2016.12.31 이전 출생)</span></label>
+              <select id="taxkids">
+                <option value="0">없음</option>
+                <option value="1">1명 (25만원)</option>
+                <option value="2">2명 (55만원)</option>
+                <option value="3">3명 (95만원)</option>
+                <option value="4">4명 (135만원)</option>
+              </select>
+            </div>
+          </div>
+          <div class="y-checks">
+            <label class="y-check"><input type="checkbox" id="homeless" checked> 무주택 세대주(또는 배우자) — 월세·청약 공제 요건</label>
+            <label class="y-check"><input type="checkbox" id="married"> 2026년 중 혼인신고 — 혼인세액공제 50만원</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="y-card">
+          <legend>2. 카드·현금영수증 사용액 (연)</legend>
+          <div class="y-field">
+            <label for="card">신용카드</label>
+            <input type="text" id="card" inputmode="numeric" placeholder="예: 18,000,000" value="18,000,000">
+          </div>
+          <div class="y-field">
+            <label for="check">체크카드·현금영수증 <span>직불·선불카드 포함</span></label>
+            <input type="text" id="check" inputmode="numeric" placeholder="예: 5,000,000" value="5,000,000">
+          </div>
+          <div class="y-row">
+            <div class="y-field">
+              <label for="market">전통시장</label>
+              <input type="text" id="market" inputmode="numeric" placeholder="예: 1,000,000" value="1,000,000">
+            </div>
+            <div class="y-field">
+              <label for="transit">대중교통</label>
+              <input type="text" id="transit" inputmode="numeric" placeholder="예: 500,000" value="500,000">
+            </div>
+          </div>
+          <div class="y-field">
+            <label for="culture">도서·공연·영화·수영장·체력단련장 <span>총급여 7,000만원 이하만 30%</span></label>
+            <input type="text" id="culture" inputmode="numeric" placeholder="예: 400,000" value="0">
+          </div>
+        </fieldset>
+
+        <fieldset class="y-card">
+          <legend>3. 월세·청약저축</legend>
+          <div class="y-field">
+            <label for="rent">월세액 (연, 원) <span>월세 × 12 · 예: 월 70만원이면 8,400,000</span></label>
+            <input type="text" id="rent" inputmode="numeric" placeholder="예: 8,400,000" value="0">
+          </div>
+          <div class="y-field">
+            <label for="savings">주택청약종합저축 납입액 (연, 원) <span>본인 명의 · 총급여 7,000만원 이하</span></label>
+            <input type="text" id="savings" inputmode="numeric" placeholder="예: 3,000,000" value="0">
+          </div>
+        </fieldset>
+
+        <fieldset class="y-card">
+          <legend>4. 의료비·교육비·보험료</legend>
+          <div class="y-row">
+            <div class="y-field">
+              <label for="med-self">본인·65세↑·6세↓·장애인 의료비 <span>한도 없음</span></label>
+              <input type="text" id="med-self" inputmode="numeric" placeholder="0" value="0">
+            </div>
+            <div class="y-field">
+              <label for="med-family">그 밖의 부양가족 의료비 <span>연 700만원 한도</span></label>
+              <input type="text" id="med-family" inputmode="numeric" placeholder="0" value="0">
+            </div>
+          </div>
+          <div class="y-field">
+            <label for="med-fertility">난임시술비 <span>30% · 한도 없음</span></label>
+            <input type="text" id="med-fertility" inputmode="numeric" placeholder="0" value="0">
+          </div>
+          <div class="y-row">
+            <div class="y-field">
+              <label for="edu-pre">취학전·초중고 교육비 <span>1명당 300만원 한도</span></label>
+              <input type="text" id="edu-pre" inputmode="numeric" placeholder="0" value="0">
+            </div>
+            <div class="y-field">
+              <label for="edu-uni">대학생 교육비 <span>1명당 900만원 한도</span></label>
+              <input type="text" id="edu-uni" inputmode="numeric" placeholder="0" value="0">
+            </div>
+          </div>
+          <div class="y-field">
+            <label for="insurance">보장성 보험료 <span>연 100만원 한도 · 12%</span></label>
+            <input type="text" id="insurance" inputmode="numeric" placeholder="0" value="0">
+          </div>
+        </fieldset>
+
+        <fieldset class="y-card">
+          <legend>5. 연금계좌·기부금</legend>
+          <div class="y-row">
+            <div class="y-field">
+              <label for="pension">연금저축 납입액 <span>연 600만원까지</span></label>
+              <input type="text" id="pension" inputmode="numeric" placeholder="0" value="0">
+            </div>
+            <div class="y-field">
+              <label for="irp">IRP·퇴직연금 납입액 <span>연금저축과 합산 900만원까지</span></label>
+              <input type="text" id="irp" inputmode="numeric" placeholder="0" value="0">
+            </div>
+          </div>
+          <div class="y-field">
+            <label for="giving">기부금 <span>1,000만원 초과분은 30% · 종류별 한도는 별도</span></label>
+            <input type="text" id="giving" inputmode="numeric" placeholder="0" value="0">
+          </div>
+        </fieldset>
+
+        <div class="y-actions">
+          <button type="submit" class="btn btn-accent">예상 공제 계산하기</button>
+          <button type="button" class="btn btn-ghost" id="reset">입력 지우기</button>
+        </div>
+      </form>
+
+      <aside class="y-result" id="result" aria-live="polite">
+        <p class="y-empty">총급여를 입력하면 결과가 여기에 나옵니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="y-section y-alt" id="limits">
+    <div class="wrap">
+      <h2>2026년 귀속 주요 공제 한도 한눈에</h2>
+      <div class="y-tablewrap">
+        <table class="y-table">
+          <thead>
+            <tr><th scope="col">항목</th><th scope="col">공제율</th><th scope="col">한도·조건</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>신용카드 등</b></td><td>신용 15% · 체크·현금 30% · 전통시장·대중교통 40% · 문화체육 30%</td><td>총급여 25% 초과분부터 · 기본한도 300만(7,000만원 이하, 자녀 1명 350만·2명 이상 400만) · 추가한도 300만</td></tr>
+            <tr><td><b>주택청약종합저축</b></td><td>40% 소득공제</td><td>연 납입 300만원 한도(최대 120만원) · 총급여 7,000만원 이하 무주택 세대주·배우자 · 무주택확인서 다음 해 2월 말까지</td></tr>
+            <tr><td><b>월세 세액공제</b></td><td>15% (총급여 5,500만원 이하 17%)</td><td>연 월세 1,000만원 한도 · 총급여 8,000만원 이하 무주택 세대주 · 2026년 지급분부터 주소지 다른 맞벌이 각각 공제(부부 합산 1,000만원)</td></tr>
+            <tr><td><b>의료비</b></td><td>15% (난임 30%)</td><td>총급여 3% 초과분 · 일반 부양가족 연 700만원 한도 · 본인·65세↑·6세↓·장애인 한도 없음</td></tr>
+            <tr><td><b>교육비</b></td><td>15%</td><td>취학전·초중고 1명당 300만원 · 대학생 1명당 900만원 · 본인 한도 없음 · 2026년부터 9세 미만 또는 초등 2학년 이하 예능·체육 학원비 포함</td></tr>
+            <tr><td><b>연금계좌</b></td><td>15% (총급여 5,500만원 초과 12%)</td><td>연금저축 600만원 + IRP 합산 900만원 한도 · 12월 31일까지 납입</td></tr>
+            <tr><td><b>보장성 보험료</b></td><td>12% (장애인 전용 15%)</td><td>연 100만원 한도</td></tr>
+            <tr><td><b>기부금</b></td><td>15% (1,000만원 초과분 30%)</td><td>종류별 한도(일반기부금 근로소득금액 30%·종교단체 10%)</td></tr>
+            <tr><td><b>자녀세액공제</b></td><td>1명 25만 · 2명 55만 · 3명 이상 95만~</td><td>2026년 귀속 9세 이상 자녀(2016.12.31 이전 출생) · 출산·입양은 첫째 30만·둘째 50만·셋째 70만</td></tr>
+            <tr><td><b>혼인세액공제</b></td><td>1인당 50만원 (생애 1회)</td><td>2024.1.1~2026.12.31 혼인신고분 · 부부 각각 50만원 · 2027년부터 세액공제 종료</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="y-note">· 2027년 사용분부터 월세 한도 1,400만원(청년 17%), 대중교통 40% 폐지, 카드 추가공제 한도 200/100만원 등이 바뀝니다. 이 계산기는 <b>2026년 귀속(2027년 1~2월 정산)</b> 기준입니다.</p>
+    </div>
+  </section>
+
+  <section class="y-section" id="faq">
+    <div class="wrap">
+      <h2>자주 묻는 질문</h2>
+      <details class="y-faq" open>
+        <summary>2026년 귀속 연말정산은 언제 하나요?</summary>
+        <p>2026년에 받은 근로소득을 2027년 1~2월에 회사에서 정산합니다. 국세청은 연말정산 간소화 서비스를 2027년 1월 15일에 개통할 예정이고, 회사가 일괄제공을 신청했다면 근로자는 1월 19일까지 홈택스·손택스에서 동의하면 됩니다.</p>
+      </details>
+      <details class="y-faq">
+        <summary>신용카드와 체크카드 중 뭘 쓰는 게 유리한가요?</summary>
+        <p>연간 사용액이 총급여의 25%를 넘는지가 먼저입니다. 25%까지는 어떤 수단으로 써도 공제 결과가 같고, 25%를 넘는 금액부터 신용카드 15%, 체크카드·현금영수증 30%, 전통시장·대중교통 40%가 적용됩니다.</p>
+      </details>
+      <details class="y-faq">
+        <summary>월세 세액공제는 얼마까지 받을 수 있나요?</summary>
+        <p>2026년 귀속은 연 월세액 1,000만원 한도로 총급여 8,000만원 이하 무주택 세대주(배우자)가 15%(총급여 5,500만원 이하 17%)를 세액공제 받습니다. 2027년 1월 1일 이후 지급분부터 한도가 1,400만원으로 늘어납니다.</p>
+      </details>
+      <details class="y-faq">
+        <summary>주택청약종합저축 소득공제는 얼마인가요?</summary>
+        <p>총급여 7,000만원 이하 무주택 세대주 또는 배우자가 연 300만원까지 납입한 금액의 40%(최대 120만원)를 소득공제 받습니다. 가입 은행에 무주택확인서를 다음 해 2월 말까지 제출해야 합니다.</p>
+      </details>
+      <details class="y-faq">
+        <summary>입력한 값이 서버로 전송되나요?</summary>
+        <p>아니요. 모든 계산은 브라우저 안에서만 이뤄지고 입력값은 어디에도 저장·전송되지 않습니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="y-section y-alt" id="about">
+    <div class="wrap">
+      <h2>계산 기준과 안내</h2>
+      <ul class="y-list">
+        <li><b>기준</b>: 2026년 귀속 연말정산(2027년 1~2월 정산) · 국세청 연말정산 종합안내와 보도자료(2026-12-02, 2026-12-16), 소득세법·조세특례제한법 현행 조문을 2026-12-22에 확인해 정리했습니다.</li>
+        <li><b>간이 추정</b>: 이 계산기는 카드 소득공제와 주요 세액공제만 단순화해 계산합니다. 근로소득공제·인적공제·근로소득세액공제·표준세율·이미 낸 세금 등은 반영하지 않으므로 실제 결정세액·환급액과 다를 수 있습니다.</li>
+        <li><b>대상에서 뺀 것</b>: 미숙아·선천성이상아 의료비(20%), 산후조리원비, 장애인 전용 보장성보험(15%), 고향사랑기부금, 주택자금(전세대출·주담대) 공제, 부녀자·한부모·경로우대 등 추가공제는 계산에 넣지 않았습니다.</li>
+        <li><b>세무 자문 아님</b>: 실제 신청과 최종 금액은 국세청 홈택스 간소화 자료와 회사 연말정산 결과로 확인하세요. 사이트에서 결제·회원가입을 받지 않습니다.</li>
+        <li><b>문의</b>: <a href="mailto:bijko03@naver.com">bijko03@naver.com</a> · 만든 곳: 뾰로롱 스튜디오(이쓰리)</li>
+      </ul>
+      <p class="y-note">함께 보기 · <a href="../tools/">무료 계산기 3종(연봉 실수령·역마진 방지·외주 견적)</a> · <a href="../housing/">주거·청약 공고 찾기</a> · <a href="https://litt.ly/ppyororong">링크 모음(litt.ly/ppyororong)</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <b>뾰로롱 스튜디오</b>
+        <p>생활 계산과 업무에 바로 쓰는 무료 도구를 만듭니다.</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">연말정산 계산기</a>
+      <a href="../tools/">무료 계산기</a>
+      <a href="../housing/">주거 공고 찾기</a>
+      <a href="https://bijko03.github.io/privacy.html">개인정보처리방침</a>
+      <a href="mailto:bijko03@naver.com">bijko03@naver.com</a>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>운영: 뾰로롱 스튜디오(이쓰리) · 문의: bijko03@naver.com · 기준 확인일: 2026-12-22</p>
+    <p>이 계산기는 2026년 귀속 연말정산 법령·국세청 안내를 바탕으로 한 간이 추정 도구이며 세무 자문이 아닙니다. 실제 공제 요건과 금액은 국세청 홈택스와 회사 연말정산 결과로 확인하세요. 일부 링크는 Google AdSense 등 광고를 통해 운영자에게 수수료가 지급될 수 있습니다.</p>
+    <p>© 2026 뾰로롱 스튜디오 · Ppyororong Studio.</p>
+  </div>
+</footer>
+<script src="yearend.js?v=20261222" defer></script>
+</body>
+</html>
