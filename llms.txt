@@ -13,6 +13,7 @@
 ## 무료 자료 (회원가입 없이 다운로드)
 - [2027 월간 목표·가계부 라이트 (xlsx)](https://bijko03.github.io/ppyororong-studio/free/2027-monthly-budget-goal-lite-KR.xlsx): 가계부 300건, 예산 12개월, 월별 저축 목표, 대시보드 포함.
 - [엑셀 단축키·함수 10선 (pdf)](https://bijko03.github.io/ppyororong-studio/free/excel-shortcuts-functions-10-KR.pdf): 실무에서 바로 쓰는 단축키와 함수 10개.
+- [2027년 1월 달라지는 제도 체크리스트 (xlsx)](https://bijko03.github.io/ppyororong-studio/free/2027-january-changes-checklist-KR.xlsx): 최저임금·4대보험·연말정산 일정·세금·복지·주거 변경 35개 항목, 체크박스와 4대보험 비교 자동계산 (2026-12-25 기준).
 
 ## 페이지
 - [홈](https://bijko03.github.io/ppyororong-studio/): 스튜디오 소개, 무료 자료, 디지털 상품 14종, 맞춤 제작 안내, FAQ
