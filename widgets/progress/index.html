@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>목표 진행률 바 · 무료 노션 위젯 | 뾰로롱</title>
+<style>
+  :root { --ink:#1c1b1a; --sub:#6b6a67; --line:#ecebe8; --bar:#7aa7f0; --track:#eef3fb; }
+  * { box-sizing:border-box; }
+  html,body { height:100%; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; color:var(--ink); background:#fff; display:flex; align-items:center; justify-content:center; }
+  .wrap { width:100%; max-width:420px; padding:18px 18px; text-align:left; }
+  .head { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+  .title { font-size:15px; font-weight:700; margin:0; }
+  .pct { font-size:22px; font-weight:800; letter-spacing:-.02em; }
+  .bar { height:12px; border-radius:999px; background:var(--track); margin:10px 0 8px; overflow:hidden; }
+  .fill { height:100%; width:0%; border-radius:999px; background:var(--bar); transition:width .3s ease; }
+  .meta { display:flex; justify-content:space-between; font-size:12.5px; color:var(--sub); }
+  form { margin-top:12px; display:flex; gap:6px; flex-wrap:wrap; }
+  input { font:inherit; font-size:13px; padding:7px 9px; border:1px solid var(--line); border-radius:10px; width:112px; }
+  button { font:inherit; font-size:13px; font-weight:600; padding:7px 11px; border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
+  .hint { margin-top:8px; font-size:11.5px; color:#a3a19c; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <p class="title" id="title">목표 진행률</p>
+    <p class="pct" id="pct">0%</p>
+  </div>
+  <div class="bar"><div class="fill" id="fill"></div></div>
+  <div class="meta"><span id="nowTxt">0원</span><span id="goalTxt">0원</span></div>
+  <form id="form" style="display:none">
+    <input id="t" placeholder="목표 이름" maxlength="20">
+    <input id="now" type="number" min="0" inputmode="numeric" placeholder="모은 금액">
+    <input id="goal" type="number" min="1" inputmode="numeric" placeholder="목표 금액">
+    <button type="submit">만들기</button>
+  </form>
+  <p class="hint" id="hint" style="display:none">링크의 ?t=이름&amp;now=650000&amp;goal=1000000 을 바꾸면 위젯이 바뀝니다.</p>
+</div>
+<script>
+(function(){
+  var P = new URLSearchParams(location.search);
+  var t = P.get('t') || '목표 진행률';
+  var now = Number(P.get('now') || 0), goal = Number(P.get('goal') || 0);
+  var c = P.get('c');
+  if (c === 'pink') document.documentElement.style.setProperty('--bar', '#f08aa8');
+  if (c === 'green') document.documentElement.style.setProperty('--bar', '#5fbf85');
+  if (c === 'yellow') document.documentElement.style.setProperty('--bar', '#eab84a');
+
+  var form = document.getElementById('form'), hint = document.getElementById('hint');
+  function won(n){ return Number(n||0).toLocaleString('ko-KR') + '원'; }
+  function render(){
+    if (!goal) { form.style.display='flex'; hint.style.display='block'; document.getElementById('title').textContent = t; return; }
+    var pct = Math.max(0, Math.min(100, Math.round(now / goal * 100)));
+    document.getElementById('title').textContent = t;
+    document.getElementById('pct').textContent = pct + '%';
+    document.getElementById('fill').style.width = pct + '%';
+    document.getElementById('nowTxt').textContent = won(now);
+    document.getElementById('goalTxt').textContent = '목표 ' + won(goal);
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var t2 = document.getElementById('t').value.trim() || '목표 진행률';
+    var n2 = Number(document.getElementById('now').value || 0), g2 = Number(document.getElementById('goal').value || 0);
+    if (!g2) return;
+    history.replaceState(null, '', '?t=' + encodeURIComponent(t2) + '&now=' + n2 + '&goal=' + g2);
+    t = t2; now = n2; goal = g2; form.style.display='none'; hint.style.display='none';
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

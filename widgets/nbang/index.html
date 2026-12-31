@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N빵 정산기 · 무료 노션 위젯 | 뾰로롱</title>
+<style>
+  :root { --ink:#1c1b1a; --sub:#6b6a67; --line:#ecebe8; --soft:#eaf7ee; }
+  * { box-sizing:border-box; }
+  html,body { height:100%; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; color:var(--ink); background:#fff; display:flex; align-items:center; justify-content:center; }
+  .wrap { width:100%; max-width:420px; padding:18px; }
+  h1 { font-size:15px; margin:0 0 10px; }
+  .row { display:flex; gap:8px; }
+  label { flex:1; font-size:12.5px; color:var(--sub); display:block; }
+  input { width:100%; margin-top:4px; font:inherit; font-size:15px; padding:9px 10px; border:1px solid var(--line); border-radius:10px; }
+  .out { margin-top:12px; background:var(--soft); border-radius:14px; padding:12px 14px; }
+  .per { font-size:26px; font-weight:800; letter-spacing:-.02em; margin:2px 0 2px; }
+  .sub { font-size:12.5px; color:var(--sub); line-height:1.5; }
+  .note { margin-top:8px; font-size:11.5px; color:#a3a19c; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🧾 N빵 정산기</h1>
+  <div class="row">
+    <label>총액 (원)<input id="total" type="number" min="0" inputmode="numeric" placeholder="예: 128000"></label>
+    <label>인원 수<input id="people" type="number" min="1" value="4" inputmode="numeric"></label>
+  </div>
+  <div class="out">
+    <div class="sub">1인당</div>
+    <div class="per" id="per">—</div>
+    <div class="sub" id="detail">총액과 인원 수를 입력하세요.</div>
+  </div>
+  <div class="note">나머지가 생기면 1원 단위로 나누어 표시합니다. 계산은 내 브라우저에서만 실행됩니다.</div>
+</div>
+<script>
+(function(){
+  var totalEl = document.getElementById('total'), peopleEl = document.getElementById('people');
+  var perEl = document.getElementById('per'), detailEl = document.getElementById('detail');
+  function won(n){ return Number(n).toLocaleString('ko-KR') + '원'; }
+  function calc(){
+    var total = Number(totalEl.value || 0), people = Math.max(1, Number(peopleEl.value || 1));
+    if (!total) { perEl.textContent = '—'; detailEl.textContent = '총액과 인원 수를 입력하세요.'; return; }
+    var base = Math.floor(total / people), rem = total - base * people;
+    perEl.textContent = won(base) + (rem ? ' + ' + rem + '원' : '');
+    if (rem === 0) detailEl.textContent = people + '명이 똑같이 ' + won(base) + '씩 내면 끝!';
+    else detailEl.textContent = people + '명이 ' + won(base) + '씩 내고, ' + (people - rem) + '명은 ' + won(base + 1) + ' · ' + rem + '명은 ' + won(base) + ' 로 나누면 딱 맞아요.';
+  }
+  totalEl.addEventListener('input', calc);
+  peopleEl.addEventListener('input', calc);
+  calc();
+})();
+</script>
+</body>
+</html>
